@@ -55,12 +55,12 @@ Add this to your agent's MCP config, substituting the token you just read:
 ```json
 "go-wp": {
   "type": "http",
-  "url": "https://mcp.krolik.run/wp/mcp",
+  "url": "https://mcp.koptev.me/wp/mcp",
   "headers": { "Authorization": "Bearer <TOKEN>" }
 }
 ```
 
-- **Claude Code**: `claude mcp add --transport http go-wp https://mcp.krolik.run/wp/mcp --header "Authorization: Bearer $GO_WP_TOKEN"` (with the value loaded into the env var, so the literal token never passes through a chat message)
+- **Claude Code**: `claude mcp add --transport http go-wp https://mcp.koptev.me/wp/mcp --header "Authorization: Bearer $GO_WP_TOKEN"` (with the value loaded into the env var, so the literal token never passes through a chat message)
 - **Devin CLI**: add the JSON block to `mcpServers` in your Devin config
 - **Other MCP clients**: remote HTTP server with an `Authorization: Bearer` header — same shape
 
