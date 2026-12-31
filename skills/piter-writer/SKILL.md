@@ -10,7 +10,7 @@ The invariants for producing validator-clean city-guide articles on **piter.now*
 ## Access map (everything goes through the go-wp MCP — there is no SSH)
 | Thing | Where | How to touch it |
 |---|---|---|
-| go-wp MCP tools | `https://mcp.krolik.run/wp/mcp` | call after your agent's MCP tool discovery (`mcp_list_tools` / ToolSearch / equivalent) |
+| go-wp MCP tools | `https://mcp.koptev.me/wp/mcp` | call after your agent's MCP tool discovery (`mcp_list_tools` / ToolSearch / equivalent) |
 | pipeline temp files (`decompiled-places-ID.jsonl`, `collection-ID.json`, `enrich-*.json`, `places-ID.jsonl`, `*-compiled.json`) | inside go-wp at `/tmp/go-wp/{project}/` | `wp_temp action=read file=<name> project=piter` — NEVER reachable by filesystem |
 | recipe skills | bundled: `../<recipe>/SKILL.md` next to this file | read locally, fresh each run |
 | `_common.md` (content rules + JSONL bible) | bundled inside every recipe dir | read EVERY run |
